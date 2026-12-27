@@ -33,6 +33,10 @@ RedirectMatch 404 /\.git
     Header set Link "</llms.txt>; rel=describedby, </sitemap-index.xml>; rel=sitemap, </.well-known/mcp/server-card.json>; rel=service-desc"
     Header append Vary "Accept"
   </FilesMatch>
+  # Copies Markdown pour les assistants : Google ne doit garder que la page web.
+  <FilesMatch "\.md$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
   <FilesMatch "^server-card\.json$">
     Header set Access-Control-Allow-Origin "*"
     Header set Access-Control-Allow-Methods "GET"

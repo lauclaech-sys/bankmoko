@@ -75,6 +75,7 @@
 
 ## Guides
 
+- [Ouvrir un compte bancaire au Congo-Brazzaville](https://bankmoko.com/guides/ouvrir-un-compte/index.md) : Les étapes pour ouvrir un compte bancaire au Congo-Brazzaville, le premier dépôt, les frais à comparer et les services gratuits dès 2027.
 - [Comprendre le dépôt à terme (DAT)](https://bankmoko.com/guides/depot-a-terme/index.md) : Ce qu’est un DAT, ce qu’il faut demander avant de bloquer votre argent et comment comparer deux offres.
 - [Envoyer de l’argent à l’étranger](https://bankmoko.com/guides/virement-international/index.md) : Les frais d’un virement international, les documents à préparer et les questions à poser à votre banque.
 - [Calculer le vrai coût d’un crédit](https://bankmoko.com/guides/cout-du-credit/index.md) : Taux, TEG, frais de dossier et assurance. Comment comparer deux offres de crédit sur le coût total en FCFA.
