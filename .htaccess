@@ -2,7 +2,7 @@
 Options -Indexes
 ErrorDocument 404 /404.html
 AddCharset utf-8 .html .css .js .json .xml .txt .svg .md
-AddType text/markdown .md
+AddType "text/markdown; charset=utf-8" .md
 AddType font/woff2 .woff2
 
 # Ne jamais servir l'historique Git copié par le déploiement
@@ -29,7 +29,8 @@ RedirectMatch 404 /\.git
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   # Ressources pour les assistants (RFC 8288). Vary : une même adresse a deux versions, HTML et Markdown.
   <FilesMatch "\.(html|md)$">
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap-index.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    # Sans guillemets dans la valeur : LiteSpeed enverrait aussi les « \ » qui les protègent.
+    Header set Link "</llms.txt>; rel=describedby, </sitemap-index.xml>; rel=sitemap, </.well-known/mcp/server-card.json>; rel=service-desc"
     Header append Vary "Accept"
   </FilesMatch>
   <FilesMatch "^server-card\.json$">
