@@ -7,7 +7,18 @@ AddType font/woff2 .woff2
 # Ne jamais servir l'historique Git copié par le déploiement
 RedirectMatch 404 /\.git
 
+# Une seule adresse : https://bankmoko.com, sans www. Le passage de http à https est fait par Hostinger (« Forcer HTTPS »).
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.bankmoko\.com$ [NC]
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteRule ^ https://bankmoko.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
 <IfModule mod_headers.c>
+  # Le navigateur retient pendant 30 jours qu'il doit utiliser HTTPS
+  Header always set Strict-Transport-Security "max-age=2592000"
+  Header set X-Frame-Options "SAMEORIGIN"
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
   <FilesMatch "\.(woff2|webp|css|js)$">
