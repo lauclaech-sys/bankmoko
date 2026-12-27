@@ -1,0 +1,16 @@
+# Hébergement Hostinger (LiteSpeed / Apache)
+Options -Indexes
+ErrorDocument 404 /404.html
+AddCharset utf-8 .html .css .js .json .xml .txt .svg
+AddType font/woff2 .woff2
+
+# Ne jamais servir l'historique Git copié par le déploiement
+RedirectMatch 404 /\.git
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(woff2|webp|css|js)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
