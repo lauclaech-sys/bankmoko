@@ -1,4 +1,6 @@
+# Content-Signal (contentsignals.org) : recherche et réponses avec lien autorisées, entraînement de modèles refusé.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
 Sitemap: https://bankmoko.com/sitemap-index.xml

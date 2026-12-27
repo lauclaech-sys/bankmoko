@@ -1,7 +1,8 @@
 # Hébergement Hostinger (LiteSpeed / Apache)
 Options -Indexes
 ErrorDocument 404 /404.html
-AddCharset utf-8 .html .css .js .json .xml .txt .svg
+AddCharset utf-8 .html .css .js .json .xml .txt .svg .md
+AddType text/markdown .md
 AddType font/woff2 .woff2
 
 # Ne jamais servir l'historique Git copié par le déploiement
@@ -13,6 +14,11 @@ RedirectMatch 404 /\.git
   RewriteCond %{HTTP_HOST} ^www\.bankmoko\.com$ [NC]
   RewriteCond %{REQUEST_URI} !^/\.well-known/
   RewriteRule ^ https://bankmoko.com%{REQUEST_URI} [R=301,L]
+
+  # Un assistant qui demande du Markdown (Accept: text/markdown) le reçoit à la même adresse, si la page en a une version.
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.md -f
+  RewriteRule ^(.*/)?$ /$1index.md [L]
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -21,6 +27,17 @@ RedirectMatch 404 /\.git
   Header set X-Frame-Options "SAMEORIGIN"
   Header set X-Content-Type-Options "nosniff"
   Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Ressources pour les assistants (RFC 8288). Vary : une même adresse a deux versions, HTML et Markdown.
+  <FilesMatch "\.(html|md)$">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </sitemap-index.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+    Header append Vary "Accept"
+  </FilesMatch>
+  <FilesMatch "^server-card\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET"
+    Header set Access-Control-Allow-Headers "Content-Type, If-None-Match"
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
   <FilesMatch "\.(woff2|webp|css|js)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>

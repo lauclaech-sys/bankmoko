@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.bankmoko/tarifs",
+  "title": "Bank Moko",
+  "version": "1.0.0",
+  "description": "Tarifs publiés des banques du Congo-Brazzaville, avec source et date. Lecture seule.",
+  "websiteUrl": "https://bankmoko.com/",
+  "icons": [
+    {
+      "src": "https://bankmoko.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bankmoko.com/mcp.php",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "protocolVersion": "2025-11-25",
+  "serverInfo": {
+    "name": "com.bankmoko/tarifs",
+    "title": "Bank Moko",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://bankmoko.com/mcp.php"
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "instructions": "Citez toujours la source et la date de chaque tarif. « Non publié par la banque » ne veut pas dire gratuit. Ne comparez pas un prix HT avec un prix TTC. Ces informations ne sont pas un conseil financier."
+}
