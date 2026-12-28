@@ -2,7 +2,7 @@
 
 > Comparez les banques du Congo, en clair. Comparateur indépendant des produits, des frais et des actualités des banques du Congo-Brazzaville (République du Congo).
 
-208 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 28 décembre 2026. Montants en francs CFA (FCFA).
+254 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 28 décembre 2026. Montants en francs CFA (FCFA).
 
 - « Non publié par la banque » veut dire que nous n’avons pas trouvé le tarif, pas que le service est gratuit.
 - HT ou TTC est précisé quand la banque l’indique : ne comparez pas un prix HT avec un prix TTC.
@@ -92,6 +92,7 @@
 - [Au Congo, machines, stocks et factures peuvent garantir un crédit](https://bankmoko.com/actualites/rnsm-garanties-mobilieres/index.md) : 22 décembre 2026
 - [23 services bancaires gratuits dès le 1er janvier 2027](https://bankmoko.com/actualites/cobac-23-services-gratuits/index.md) : 18 décembre 2026
 - [UBA Congo : un tirage au sort pour les dépôts de 50 000 FCFA et plus](https://bankmoko.com/actualites/uba-to-longa/index.md) : 27 novembre 2026
+- [La BCI annonce la nomination de son directeur général](https://bankmoko.com/actualites/bci-directeur-general/index.md) : 17 septembre 2026
 - [La Banque Postale lance sa société de bourse](https://bankmoko.com/actualites/bpc-bourse/index.md) : 10 août 2026
 - [La BCH lance DefaCash, un microcrédit sur MTN MoMo](https://bankmoko.com/actualites/bch-defacash/index.md) : 21 juillet 2026
 - [La Banque Postale ouvre l’agence VIP Bêta à Pointe-Noire](https://bankmoko.com/actualites/bpc-agence-beta/index.md) : 8 juin 2026
