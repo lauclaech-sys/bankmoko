@@ -89,6 +89,7 @@
 
 ## Actualités des banques au Congo
 
+- [Au Congo, machines, stocks et factures peuvent garantir un crédit](https://bankmoko.com/actualites/rnsm-garanties-mobilieres/index.md) : 22 décembre 2026
 - [23 services bancaires gratuits dès le 1er janvier 2027](https://bankmoko.com/actualites/cobac-23-services-gratuits/index.md) : 18 décembre 2026
 - [UBA Congo : un tirage au sort pour les dépôts de 50 000 FCFA et plus](https://bankmoko.com/actualites/uba-to-longa/index.md) : 27 novembre 2026
 - [La Banque Postale lance sa société de bourse](https://bankmoko.com/actualites/bpc-bourse/index.md) : 10 août 2026
