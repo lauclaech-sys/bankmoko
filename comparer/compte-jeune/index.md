@@ -8,7 +8,7 @@ Les conditions et le prix des comptes réservés aux jeunes et aux étudiants.
 
 | Banque | Compte jeune / étudiant (conditions, prix) |
 | --- | --- |
-| [BGFIBank Congo](https://bankmoko.com/banques/bgfibank-congo/) | **Compte junior, réservé à la Banque privée : 250 000 FCFA à l’ouverture, solde minimum de 2 500 000 FCFA**. Source : Conditions générales de banque, particuliers, janvier 2025, vérifié le 26 déc. 2026. Document de 2025, qui a pu changer. |
+| [BGFIBank Congo](https://bankmoko.com/banques/bgfibank-congo/) | **Compte junior, réservé à la Banque privée : 250 000 FCFA à l’ouverture, solde minimum de 2 500 000 FCFA**. Source : Conditions générales de banque, particuliers, janvier 2026, vérifié le 28 déc. 2026. |
 | [Banque Postale](https://bankmoko.com/banques/banque-postale/) | Non publié par la banque. |
 | [BCH](https://bankmoko.com/banques/bch/) | Non publié par la banque. |
 | [BCI](https://bankmoko.com/banques/bci/) | Non publié par la banque. |

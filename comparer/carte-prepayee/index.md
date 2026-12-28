@@ -9,7 +9,7 @@ Le prix d’achat et les frais de recharge des cartes prépayées.
 | Banque | Carte prépayée (prix d’achat) | Carte prépayée (frais de recharge) |
 | --- | --- | --- |
 | [Banque Postale](https://bankmoko.com/banques/banque-postale/) | **18 000 FCFA HT pour 2 ans (Visa prépayée)** (par opération). Source : [Banque Postale du Congo, page « Visa prépayée »](https://banquepostale.cg/visa-prepayee/), vérifié le 27 déc. 2026. | Non publié par la banque. |
-| [BGFIBank Congo](https://bankmoko.com/banques/bgfibank-congo/) | **20 000 FCFA par an (Visa prépayée)** (HT). Source : Conditions générales de banque, particuliers, janvier 2025, vérifié le 26 déc. 2026. Document de 2025, qui a pu changer. | Non publié par la banque. |
+| [BGFIBank Congo](https://bankmoko.com/banques/bgfibank-congo/) | **20 000 FCFA par an (Visa prépayée)** (HT). Source : Conditions générales de banque, particuliers, janvier 2026, vérifié le 28 déc. 2026. | **595 FCFA TTC** (par opération). Source : Conditions générales de banque, particuliers, janvier 2026, vérifié le 28 déc. 2026. |
 | [BCH](https://bankmoko.com/banques/bch/) | Non publié par la banque. | Non publié par la banque. |
 | [BCI](https://bankmoko.com/banques/bci/) | Non publié par la banque. | Non publié par la banque. |
 | [BOA Congo](https://bankmoko.com/banques/boa-congo/) | Non publié par la banque. | Non publié par la banque. |

@@ -2,7 +2,7 @@
 
 > Comparez les banques du Congo, en clair. Comparateur indépendant des produits, des frais et des actualités des banques du Congo-Brazzaville (République du Congo).
 
-176 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 27 décembre 2026. Montants en francs CFA (FCFA).
+180 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 28 décembre 2026. Montants en francs CFA (FCFA).
 
 - « Non publié par la banque » veut dire que nous n’avons pas trouvé le tarif, pas que le service est gratuit.
 - HT ou TTC est précisé quand la banque l’indique : ne comparez pas un prix HT avec un prix TTC.
@@ -87,7 +87,7 @@
 - [Services bancaires gratuits](https://bankmoko.com/services-gratuits/index.md) : les 23 services gratuits dès le 1er janvier 2027
 - [Glossaire](https://bankmoko.com/glossaire/index.md) : les mots de la banque expliqués simplement
 
-## Actualités
+## Actualités des banques au Congo
 
 - [23 services bancaires gratuits dès le 1er janvier 2027](https://bankmoko.com/actualites/cobac-23-services-gratuits/index.md) : 18 décembre 2026
 - [UBA Congo : un tirage au sort pour les dépôts de 50 000 FCFA et plus](https://bankmoko.com/actualites/uba-to-longa/index.md) : 27 novembre 2026
