@@ -2,7 +2,7 @@
 
 > Comparez les banques du Congo, en clair. Comparateur indépendant des produits, des frais et des actualités des banques du Congo-Brazzaville (République du Congo).
 
-187 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 28 décembre 2026. Montants en francs CFA (FCFA).
+199 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 28 décembre 2026. Montants en francs CFA (FCFA).
 
 - « Non publié par la banque » veut dire que nous n’avons pas trouvé le tarif, pas que le service est gratuit.
 - HT ou TTC est précisé quand la banque l’indique : ne comparez pas un prix HT avec un prix TTC.
