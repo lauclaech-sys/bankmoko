@@ -20,7 +20,7 @@ Banque en activité. Statut : APEC Congo ; BAD (26 janv. 2026), vérifié le 23�
 
 ## Comptes
 
-- Dépôt initial minimum (compte courant) : **50 000 FCFA**. Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer.
+- Dépôt initial minimum (compte courant) : **30 000 FCFA**. Source : [UBA Congo, page « Compte courant »](https://www.ubacongobrazzaville.com/banque-des-particuliers/nos-comptes-bancaires/compte-courant/), vérifié le 28 déc. 2026.
 - Frais d’ouverture de compte : **Gratuit**. Source : [UBA Congo, page « Compte courant »](https://www.ubacongobrazzaville.com/banque-des-particuliers/nos-comptes-bancaires/compte-courant/), vérifié le 28 déc. 2026. Gratuit (règle COBAC) : obligatoire dès le 1er janvier 2027.
 - Frais de tenue de compte (par mois) : **Gratuit**. Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer. Gratuit (règle COBAC) : obligatoire dès le 1er janvier 2027.
 - Frais de clôture de compte : **25 000 FCFA** (par opération, HT ou TTC non précisé). Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer.
@@ -31,7 +31,7 @@ Banque en activité. Statut : APEC Congo ; BAD (26 janv. 2026), vérifié le 23�
 
 ## Cartes
 
-- Carte de base GIMAC ou de retrait (prix ou cotisation annuelle) : **20 000 FCFA à l’émission (carte de retrait) ; cotisation annuelle non indiquée** (HT ou TTC non précisé). Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer.
+- Carte de base GIMAC ou de retrait (prix ou cotisation annuelle) : **29 750 FCFA à l’achat (carte de débit Visa ou Mastercard) ; cotisation annuelle non indiquée** (HT ou TTC non précisé). Source : [UBA Congo, page « Carte Visa Classique Débit »](https://www.ubacongobrazzaville.com/banque-des-particuliers/cartes-bancaires/carte-visa-classique-debit/), vérifié le 28 déc. 2026.
 - Carte Visa Classic (cotisation annuelle) : **29 750 FCFA à l’achat, carte valable 2 ans ; cotisation annuelle non indiquée** (HT ou TTC non précisé). Source : [UBA Congo, page « Carte Visa Classique Débit »](https://www.ubacongobrazzaville.com/banque-des-particuliers/cartes-bancaires/carte-visa-classique-debit/), vérifié le 28 déc. 2026.
 - Carte prépayée (prix d’achat) : **25 000 FCFA (Visa prépayée Africard)** (par opération, HT ou TTC non précisé). Source : [UBA Congo, page « Carte Visa prépayée »](https://www.ubacongobrazzaville.com/banque-des-particuliers/cartes-bancaires/carte-visa-prepayee/), vérifié le 28 déc. 2026.
 - Carte prépayée (frais de recharge) : **1 % HT du montant par Internet Banking ; prix en agence non publié** (par opération). Source : [UBA Congo, page « UBA Internet Banking »](https://www.ubacongobrazzaville.com/banque-des-particuliers/nos-produits-digitaux/services-bancaires-en-ligne/uba-internet-banking/), vérifié le 28 déc. 2026.
@@ -74,7 +74,7 @@ Banque en activité. Statut : APEC Congo ; BAD (26 janv. 2026), vérifié le 23�
 
 ## Banque à distance et mobile money
 
-- Application mobile / banque en ligne (abonnement) : **U-Direct : 1 500 FCFA par mois et 250 FCFA par opération** (HT ou TTC non précisé). Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer.
+- Application mobile / banque en ligne (abonnement) : **Pack Mobile : 3 000 FCFA HT par mois ; Pack Internet Banking : 5 500 FCFA HT par mois**. Source : [UBA Congo, page « Packs digitaux »](https://www.ubacongobrazzaville.com/banque-des-particuliers/nos-produits-digitaux/packs-digitaux/), vérifié le 28 déc. 2026.
 - Alertes SMS (abonnement) : **Gratuit**. Source : [UBA Congo, « Conditions de banque UBA Congo 2023 » (PDF mis en ligne en oct. 2024)](https://www.ubacongobrazzaville.com/wp-content/uploads/sites/10/2024/10/CONDITIONS-DE-BANQUE-UBA-CONGO-2023-derniere-version.pdf), vérifié le 23 déc. 2026. Document de 2023, qui a pu changer.
 
 ## Épargne et placements
