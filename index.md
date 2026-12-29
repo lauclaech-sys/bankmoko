@@ -2,7 +2,7 @@
 
 > Comparez les banques du Congo, en clair. Comparateur indépendant des produits, des frais et des actualités des banques du Congo-Brazzaville (République du Congo).
 
-258 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 29 décembre 2026. Montants en francs CFA (FCFA).
+271 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 29 décembre 2026. Montants en francs CFA (FCFA).
 
 - « Non publié par la banque » veut dire que nous n’avons pas trouvé le tarif, pas que le service est gratuit.
 - HT ou TTC est précisé quand la banque l’indique : ne comparez pas un prix HT avec un prix TTC.
@@ -67,6 +67,7 @@
 - [BGFIBank Congo](https://bankmoko.com/banques/bgfibank-congo/index.md) : BGFIBank Congo. Banque en activité
 - [BOA Congo](https://bankmoko.com/banques/boa-congo/index.md) : Bank of Africa Congo (ex-La Congolaise de Banque). Banque en activité
 - [BSCA Bank](https://bankmoko.com/banques/bsca-bank/index.md) : Banque Sino-Congolaise pour l'Afrique. Banque en activité
+- [CAPPED](https://bankmoko.com/banques/capped/index.md) : Caisse de Participation à la Promotion des Entreprises et à leur Développement. Établissement de microfinance
 - [CCA-Bank Congo](https://bankmoko.com/banques/cca-bank-congo/index.md) : CCA-Bank Congo (succursale). Banque autorisée, ouverture non confirmée
 - [Crédit du Congo](https://bankmoko.com/banques/credit-du-congo/index.md) : Crédit du Congo. Banque en activité
 - [Ecobank Congo](https://bankmoko.com/banques/ecobank-congo/index.md) : Ecobank Congo. Banque en activité
