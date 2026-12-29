@@ -28,9 +28,9 @@ Banque en activité. Statut : APEC Congo ; BAD (26 janv. 2026), vérifié le 23�
 
 ## Cartes
 
-- Carte de base GIMAC ou de retrait (prix ou cotisation annuelle) : **Kimia : 31 675 FCFA ; Mobembo : 42 375 FCFA (abonnement annuel)** (HT ou TTC non précisé). Source : [BCI, page « La monétique – Nos cartes bancaires »](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
-- Carte Visa Classic (cotisation annuelle) : **88 604 FCFA (abonnement annuel)** (HT ou TTC non précisé). Source : [BCI, page « La monétique – Nos cartes bancaires »](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
-- Carte Visa Gold ou haut de gamme (cotisation annuelle) : **154 760 FCFA (abonnement annuel)** (HT ou TTC non précisé). Source : [BCI, page « La monétique – Nos cartes bancaires »](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
+- Carte de base GIMAC ou de retrait (prix ou cotisation annuelle) : **Kimia : 31 675 FCFA ; Mobembo : 42 375 FCFA (abonnement annuel, TTC)**. Source : [BCI, page « La monétique – Nos cartes bancaires » ; TTC selon ses conditions de banque de juillet 2023](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
+- Carte Visa Classic (cotisation annuelle) : **88 604 FCFA (abonnement annuel, TTC)**. Source : [BCI, page « La monétique – Nos cartes bancaires » ; TTC selon ses conditions de banque de juillet 2023](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
+- Carte Visa Gold ou haut de gamme (cotisation annuelle) : **154 760 FCFA (abonnement annuel, TTC)**. Source : [BCI, page « La monétique – Nos cartes bancaires » ; TTC selon ses conditions de banque de juillet 2023](https://www.bcicongo.com/?page_id=5174), vérifié le 23 déc. 2026.
 - Réédition du code secret : **25 468 FCFA** (par opération, TTC). Source : [BCI, conditions de banque des particuliers, juillet 2023](https://www.bcicongo.com/?page_id=5186), vérifié le 28 déc. 2026. Document de 2023, qui a pu changer.
 - Opposition sur carte : **Gratuit**. Source : [BCI, conditions de banque des particuliers, juillet 2023](https://www.bcicongo.com/?page_id=5186), vérifié le 28 déc. 2026. Document de 2023, qui a pu changer.
 
