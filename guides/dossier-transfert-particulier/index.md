@@ -8,10 +8,10 @@ Vous pouvez envoyer de l’argent hors de la CEMAC. Les pièces demandées dépe
 
 ## Les seuils à connaître
 
-- **Jusqu’à 1 000 000 FCFA par mois** : vous indiquez simplement l’origine de l’argent.
-- **Au-dessus de 1 000 000 FCFA** : vous présentez des justificatifs.
-- **Pour un voyage, 5 000 000 FCFA par personne et par voyage** : c’est le plafond de devises, en billets, carte et virement réunis. Au-delà, il faut justifier le besoin.
-- **À la frontière, plus de 5 000 000 FCFA en espèces** : vous devez les déclarer à la douane, à l’entrée comme à la sortie.
+- **Jusqu’à 1 000 000 FCFA par mois** : vous indiquez simplement l’origine de l’argent.
+- **Au-dessus de 1 000 000 FCFA** : vous présentez des justificatifs.
+- **Pour un voyage, 5 000 000 FCFA par personne et par voyage** : c’est le plafond de devises, en billets, carte et virement réunis. Au-delà, il faut justifier le besoin.
+- **À la frontière, plus de 5 000 000 FCFA en espèces** : vous devez les déclarer à la douane, à l’entrée comme à la sortie.
 
 ## Pièces de base
 

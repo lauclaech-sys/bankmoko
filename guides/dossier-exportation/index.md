@@ -8,7 +8,7 @@ Quand vous vendez à l’étranger, la règle principale est simple : l’argent
 
 ## Les étapes
 
-1. **Domiciliez l’exportation** dans une banque de la CEMAC dès 5 000 000 FCFA.
+1. **Domiciliez l’exportation** dans une banque de la CEMAC dès 5 000 000 FCFA.
 2. **Déclarez l’exportation** auprès de la douane, pour des biens.
 3. **Signez l’engagement de change.** Vous promettez de faire revenir la recette.
 4. **Encaissez le paiement** par votre banque dans les 150 jours qui suivent l’exportation des biens.
@@ -36,7 +36,7 @@ Chaque exportation de services repose sur un contrat, un bon de commande ou une 
 - le prix et les modalités de paiement
 - la date de signature et la durée
 
-La domiciliation est obligatoire dès 5 000 000 FCFA, comme pour les biens. La recette passe aussi par votre banque.
+La domiciliation est obligatoire dès 5 000 000 FCFA, comme pour les biens. La recette passe aussi par votre banque.
 
 ## Si vous recevez moins que prévu
 

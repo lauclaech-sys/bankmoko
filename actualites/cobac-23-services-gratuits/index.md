@@ -10,4 +10,22 @@ La liste passe de 22 à 23 services. Elle couvre par exemple l’ouverture et la
 
 Nous n’avons pas encore trouvé le texte officiel en ligne : cette information vient de la presse.
 
+## Ce qui change par rapport à avant
+
+- **Le solde sur téléphone** : le consulter par application, sur le site de la banque ou par code USSD devient clairement gratuit.
+- **Les chèques** : le nombre de formules gratuites passe de 50 à 25 par an, sur demande.
+- **L’argent reçu de l’étranger** : encaisser un virement venu d’un pays hors de la CEMAC n’est plus dans la liste gratuite. Les familles qui reçoivent de l’argent de la diaspora peuvent être concernées.
+
+## Ce qui peut encore être facturé
+
+- Le prix du SMS demandé par l’opérateur, pour les alertes envoyées par la banque.
+- Certains coûts d’intermédiaires sur les paiements par carte dans la CEMAC.
+- Les retraits en agence et les virements internes faits depuis un compte de paiement, comme un compte mobile money.
+
+## Qui doit appliquer cette règle
+
+Elle concerne les banques, les microfinances et les établissements de paiement des six pays de la CEMAC. Ils doivent aussi afficher et publier la liste de leurs services gratuits.
+
+Si un service de la liste vous est facturé après le 1er janvier 2027, demandez une explication écrite à votre établissement. Le détail se trouve sur la page [Services gratuits](https://bankmoko.com/services-gratuits/).
+
 Liste complète : https://bankmoko.com/services-gratuits/

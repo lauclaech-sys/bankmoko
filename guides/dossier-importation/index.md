@@ -9,18 +9,18 @@ Payer un fournisseur hors de la CEMAC est possible, mais la banque doit vérifie
 ## Les étapes
 
 1. **Déclarez l’importation** auprès de la douane avant d’acheter des biens. Certains produits demandent aussi l’autorisation d’un ministère.
-2. **Domiciliez l’opération** dans une banque dès 5 000 000 FCFA. La domiciliation désigne la banque qui suit le dossier du début à la fin.
+2. **Domiciliez l’opération** dans une banque dès 5 000 000 FCFA. La domiciliation désigne la banque qui suit le dossier du début à la fin.
 3. **Déposez l’ordre de transfert** avec les pièces. Quand tout est conforme, la banque doit émettre l’ordre dans les 2 jours ouvrés.
 4. **Fermez le dossier** après la livraison, avec les preuves de l’importation. On appelle cette étape l’apurement.
 
-Au-dessus de 100 000 000 FCFA, le transfert se déclare à la BEAC et au ministère chargé de la monnaie au moins 30 jours avant.
+Au-dessus de 100 000 000 FCFA, le transfert se déclare à la BEAC et au ministère chargé de la monnaie au moins 30 jours avant.
 
 ## Pièces prévues par les textes
 
 - Ordre de transfert signé, daté de moins de 15 jours, avec votre adresse électronique
 - Registre du commerce (RCCM) de l’entreprise
 - Demande d’autorisation de transfert, préparée par la banque
-- Justificatifs de l’opération, exigés au-dessus de 1 000 000 FCFA
+- Justificatifs de l’opération, exigés au-dessus de 1 000 000 FCFA
 
 ## Pour des biens
 
