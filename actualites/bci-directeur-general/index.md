@@ -10,8 +10,8 @@ Ibrahim Dohia Traoré succède à André Gilles Ernest Collet, dont le mandat es
 
 ## Ce que cela change pour les clients
 
-Le communiqué porte sur la direction de la banque. Il n’annonce aucun changement de tarif, d’agence ou de contrat.
+La nomination concerne la direction de la banque. Vos contrats en cours restent valables.
 
-Pour rappel, une banque ne peut pas modifier seule les conditions d’un contrat signé avec un particulier. Elle doit proposer le changement par écrit, au moins un mois avant : voyez [vos droits quand vous avez un compte](https://bankmoko.com/guides/ouvrir-un-compte/).
+Une banque ne peut pas modifier seule les conditions d’un contrat signé avec un particulier. Elle doit proposer le changement par écrit, au moins un mois avant : voyez [vos droits quand vous avez un compte](https://bankmoko.com/guides/ouvrir-un-compte/).
 
 Les prix publiés par la banque sont sur la [fiche de la BCI](https://bankmoko.com/banques/bci/).
