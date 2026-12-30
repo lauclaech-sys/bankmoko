@@ -2,7 +2,7 @@
 
 > Comparez les banques du Congo, en clair. Comparateur indépendant des produits, des frais et des actualités des banques du Congo-Brazzaville (République du Congo).
 
-298 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 30 décembre 2026. Montants en francs CFA (FCFA).
+301 valeurs publiées par les banques, chacune avec sa source et sa date. Dernière vérification le 30 décembre 2026. Montants en francs CFA (FCFA).
 
 - « Non publié par la banque » veut dire que nous n’avons pas trouvé le tarif, pas que le service est gratuit.
 - HT ou TTC est précisé quand la banque l’indique : ne comparez pas un prix HT avec un prix TTC.
@@ -71,6 +71,7 @@
 - [CCA-Bank Congo](https://bankmoko.com/banques/cca-bank-congo/index.md) : CCA-Bank Congo (succursale). Banque autorisée, ouverture non confirmée
 - [Charden Farell](https://bankmoko.com/banques/charden-farell/index.md) : Groupe Charden Farell (GCF). Établissement de microfinance
 - [COFINA Congo](https://bankmoko.com/banques/cofina-congo/index.md) : Compagnie Financière Africaine Congo. Établissement de microfinance
+- [COMIFI](https://bankmoko.com/banques/comifi/index.md) : Congolaise de microfinance. Établissement de microfinance
 - [Crédit du Congo](https://bankmoko.com/banques/credit-du-congo/index.md) : Crédit du Congo. Banque en activité
 - [Ecobank Congo](https://bankmoko.com/banques/ecobank-congo/index.md) : Ecobank Congo. Banque en activité
 - [MUCODEC](https://bankmoko.com/banques/mucodec/index.md) : Mutuelles Congolaises d'Épargne et de Crédit. Établissement de microfinance
@@ -94,6 +95,7 @@
 
 - [Au Congo, machines, stocks et factures peuvent garantir un crédit](https://bankmoko.com/actualites/rnsm-garanties-mobilieres/index.md) : 22 décembre 2026
 - [23 services bancaires gratuits dès le 1er janvier 2027](https://bankmoko.com/actualites/cobac-23-services-gratuits/index.md) : 18 décembre 2026
+- [La COMIFI placée sous administration provisoire](https://bankmoko.com/actualites/comifi-administration-provisoire/index.md) : 7 décembre 2026
 - [UBA Congo : un tirage au sort pour les dépôts de 50 000 FCFA et plus](https://bankmoko.com/actualites/uba-to-longa/index.md) : 27 novembre 2026
 - [La MUCODEC annonce trois nouvelles caisses](https://bankmoko.com/actualites/mucodec-nouvelles-caisses/index.md) : 30 octobre 2026
 - [La BCI annonce la nomination de son directeur général](https://bankmoko.com/actualites/bci-directeur-general/index.md) : 17 septembre 2026
