@@ -42,6 +42,21 @@ La domiciliation est obligatoire dès 5 000 000 FCFA, comme pour les biens. La r
 
 Une banque étrangère ou un intermédiaire peut retenir des frais. Gardez les justificatifs : ils expliquent la différence entre la facture et la somme reçue. Une remise accordée au client ou un retour de marchandises se justifie de la même façon.
 
+## Se protéger contre un impayé
+
+L’obligation de faire revenir la recette existe même si votre client paie en retard. Prenez donc vos précautions avant d’expédier :
+
+- demandez un acompte à un nouveau client
+- écrivez au contrat la monnaie, la date et le mode de paiement
+- pour une somme importante, étudiez la [remise ou le crédit documentaire](https://bankmoko.com/guides/remise-documentaire/)
+- gardez les relances écrites : elles montrent vos démarches
+
+Si le retard risque de dépasser 150 jours, prévenez votre banque avant l’échéance et demandez-lui la marche à suivre.
+
+## Exemple de calendrier
+
+Vous expédiez des marchandises le 1er mars. Les 150 jours se terminent le 29 juillet. Un client qui paie à 90 jours vous laisse environ deux mois de marge ; un client qui paie à 180 jours dépasse le délai.
+
 ## Les questions à poser à la banque
 
 - Quels frais prenez-vous sur un virement reçu de l’étranger ?

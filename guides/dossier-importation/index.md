@@ -49,6 +49,22 @@ Préparez en plus :
 - justificatifs fiscaux, si une retenue s’applique
 - pour un service entre sociétés d’un même groupe, la justification du prix
 
+## Prévoir le coût et le délai
+
+Le paiement du fournisseur n’est pas la seule dépense. Comptez aussi :
+
+- les frais du [virement international](https://bankmoko.com/guides/virement-international/) : commission, commission BEAC, taxe et change
+- les frais de domiciliation, si la banque en prend
+- le transport, l’assurance et les droits de douane
+
+Le délai de 2 jours ouvrés commence quand le dossier est conforme, pas le jour de votre première visite. Préparez les pièces avant de promettre une date à votre fournisseur.
+
+## Choisir le mode de paiement
+
+- **Virement avant l’expédition** : simple, mais vous payez sans avoir reçu la marchandise.
+- **Virement après la livraison** : plus sûr pour vous, si le fournisseur accepte.
+- **[Remise ou crédit documentaire](https://bankmoko.com/guides/remise-documentaire/)** : les banques échangent les documents contre le paiement ou un engagement de payer.
+
 ## Ce qui bloque souvent un dossier
 
 - Le montant demandé ne correspond pas à la facture ou au contrat.

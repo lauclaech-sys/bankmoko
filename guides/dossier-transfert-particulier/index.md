@@ -30,6 +30,20 @@ Ces pièces sont celles que les banques demandent en général. Faites confirmer
 - **Achat en ligne ou à distance** : facture ou bon de commande
 - **Salaire d’un travailleur étranger** : contrat de travail, bulletins de salaire, titre de séjour
 
+## Les étapes d’un envoi
+
+1. Demandez à votre banque la liste des pièces pour votre motif et votre montant.
+2. Demandez le total des frais, taxes comprises, et la somme que recevra le bénéficiaire.
+3. Vérifiez que les noms et les montants sont les mêmes sur toutes les pièces.
+4. Déposez le dossier et gardez une copie avec la date.
+5. Conservez la preuve d’envoi jusqu’à la réception de l’argent.
+
+Pour des frais de scolarité ou des soins, commencez plusieurs semaines avant la date limite : une pièce manquante peut retarder l’envoi.
+
+## Combien cela coûte
+
+Les frais comprennent souvent une commission avec un minimum, une commission BEAC et une taxe. Notre guide [Envoyer de l’argent à l’étranger](https://bankmoko.com/guides/virement-international/) donne un calcul détaillé, et le [comparatif](https://bankmoko.com/comparer/virement-international/) montre les frais publiés par chaque banque.
+
 ## Pour obtenir des devises de voyage
 
 Le règlement prévoit ces documents :
